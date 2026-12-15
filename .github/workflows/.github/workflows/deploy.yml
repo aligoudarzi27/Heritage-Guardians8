@@ -1,5 +1,6 @@
 name: Deploy Vite app to GitHub Pages
 
+# Rebuild after dependency correction
 on:
   push:
     branches:
