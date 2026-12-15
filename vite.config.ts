@@ -6,8 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    // GitHub Pages project-site path: https://<user>.github.io/Heritage-Guardians/
-    base: '/Heritage-Guardians/',
+    // GitHub Pages project-site path: https://aligoudarzi27.github.io/Heritage-Guardians8/
+    base: '/Heritage-Guardians8/',
     plugins: [
       react(),
       tailwindcss(),
